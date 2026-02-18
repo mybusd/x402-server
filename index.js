@@ -112,9 +112,9 @@ app.get("/", (req, res) => {
   });
 });
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
-  console.log(`🚀 x402 服务器运行在 http://localhost:${PORT}`);
+  console.log(`🚀 x402 服务器运行在 port ${PORT}`);
   console.log(`📝 支付地址: ${PAY_TO}`);
   console.log(`📋 测试命令:`);
   console.log(`   curl http://localhost:${PORT}/health`);
